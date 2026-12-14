@@ -8,6 +8,15 @@
     "dark": "#171716"
   },
   "favicon": "/runway-icon.svg",
+  "seo": {
+    "metatags": {
+      "robots": "noindex"
+    }
+  },
+  "banner": {
+    "content": "These are the docs for Runway v2. For cfo.ai, go to [docs.cfo.ai](https://docs.cfo.ai).",
+    "dismissible": true
+  },
   "navigation": {
     "pages": [
       {

@@ -228,56 +228,14 @@
   },
   "redirects": [
     {
-      "source": "/concepts/drivers",
-      "destination": "/concepts/drivers/drivers-basics"
+      "source": "/",
+      "destination": "https://docs.cfo.ai/guides/move-from-v2",
+      "permanent": true
     },
     {
-      "source": "/concepts/dimensions",
-      "destination": "/concepts/dimensions/dimensions-basics"
-    },
-    {
-      "source": "/concepts/databases",
-      "destination": "/concepts/databases/databases-basics"
-    },
-    {
-      "source": "/concepts/models",
-      "destination": "/concepts/models/models-basics"
-    },
-    {
-      "source": "/concepts/pages",
-      "destination": "/concepts/pages/pages-basics"
-    },
-    {
-      "source": "/concepts/formulas",
-      "destination": "/concepts/formulas/formulas-basics"
-    },
-    {
-      "source": "/integrations/accounting",
-      "destination": "/integrations/accounting/quickbooks-online"
-    },
-    {
-      "source": "/integrations/hris",
-      "destination": "/integrations/hris/rippling"
-    },
-    {
-      "source": "/integrations/revenue",
-      "destination": "/integrations/revenue/hubspot"
-    },
-    {
-      "source": "/integrations/data-storage",
-      "destination": "/integrations/data-storage/file-upload"
-    },
-    {
-      "source": "/guides/modeling/fixing-errors",
-      "destination": "/reference/errors-troubleshooting"
-    },
-    {
-      "source": "/guides/sharing/user-roles",
-      "destination": "/guides/sharing/permissions"
-    },
-    {
-      "source": "/guides/sharing/access-levels",
-      "destination": "/guides/sharing/permissions"
+      "source": "/:slug*",
+      "destination": "https://docs.cfo.ai/guides/move-from-v2",
+      "permanent": true
     }
   ],
   "logo": {
